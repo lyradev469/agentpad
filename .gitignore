@@ -1,0 +1,55 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+*.env
+
+# Secrets & tokens
+*.key
+*.pem
+secrets/
+credentials.json
+
+# Private keys
+id_rsa
+id_rsa.*
+*.secret
+
+# Build artifacts
+out/
+cache/
+node_modules/
+next-env.d.ts
+.next/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Test coverage
+coverage/
+lcov.info
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Deployment scripts
+*.backup
+*.old
+
+# Sensitive broadcast data
+broadcast/*/run-latest.json
+cache/*/
